@@ -1,4 +1,3 @@
-import java.util.Set;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 
 public abstract class DeltaSteppingBase implements IDeltaStepping {
